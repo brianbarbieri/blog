@@ -116,6 +116,8 @@ const translations = {
 let currentLang = 'en';
 
 function updateLanguage() {
+    document.documentElement.lang = currentLang;
+
     // Sidebar & navigation
     document.getElementById('dropdown-btn-rooms').innerHTML = `<i class="fa fa-house"></i> ${translations[currentLang].rooms}`;
     document.getElementById('bookLink').innerHTML = `<i class="fa fa-seedling"></i> ${translations[currentLang].book}`;

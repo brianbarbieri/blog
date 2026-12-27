@@ -82,6 +82,14 @@
     const toThumb = (src) => src.replace(/(\.\w+)$/, '_small$1');
     const toImg = (src) => src.replace(/(\.\w+)$/, '_med$1');
 
+    function altText(section, entry, i) {
+        if (section === 'property') {
+            return `Casa Modero bed and breakfast in Cartosio, Piedmont - photo ${i + 1}`;
+        }
+        const room = SECTIONS[section].label;
+        return `${entry.caption} in the room ${room} at Casa Modero bed and breakfast`;
+    }
+
     const CSS = `
   .cm-grid {
     display: grid;
@@ -207,6 +215,7 @@
 
         temp.onload = () => {
             imgEl.src = toImg(entry.src);
+            imgEl.alt = altText(lbSection, entry, lbIndex);
             imgEl.style.opacity = '1';
         };
     }
@@ -244,6 +253,7 @@
 
             const t = document.createElement('img');
             t.src = toThumb(img.src);
+            t.alt = altText(key, img, i);
             t.loading = 'lazy';
 
             thumb.appendChild(t);

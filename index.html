@@ -4,9 +4,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Casa Modero | Bed &amp; Breakfast in Cartosio, Piedmont, Italy</title>
     <meta name="description"
-        content="Casa Modero is a three-bedroom Bed & Breakfast located in Cartosio, in the beautiful valley of the Erro, Piedmont, Italy.">
-    <title>Casa Modero - Bed &amp; Breakfast located in Cartosio</title>
+        content="Three-bedroom bed &amp; breakfast in Cartosio, Piedmont. Private bathrooms, breakfast with garden produce, close to Acqui Terme, wineries and the Ligurian coast.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://modero.xyz/">
+    <meta name="theme-color" content="#2a2620">
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Casa Modero">
+    <meta property="og:title" content="Casa Modero | Bed &amp; Breakfast in Cartosio, Piedmont, Italy">
+    <meta property="og:description"
+        content="Three-bedroom bed &amp; breakfast in the Erro valley, Piedmont. Private bathrooms, breakfast with garden produce, close to Acqui Terme and the Ligurian coast.">
+    <meta property="og:url" content="https://modero.xyz/">
+    <meta property="og:image" content="https://modero.xyz/static/images/house/other/0_med.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="674">
+    <meta property="og:image:alt" content="Aerial view of Casa Modero, a yellow house with red shutters in the hills of Cartosio">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BedAndBreakfast",
+        "@id": "https://modero.xyz/#bedandbreakfast",
+        "name": "Casa Modero",
+        "url": "https://modero.xyz/",
+        "description": "Three-bedroom bed & breakfast in Cartosio, in the valley of the Erro, Piedmont, Italy. Each room has a private bathroom and breakfast is included.",
+        "image": [
+            "https://modero.xyz/static/images/house/other/0_med.jpg",
+            "https://modero.xyz/static/images/house/olivo/1_med.jpg",
+            "https://modero.xyz/static/images/house/melanzana/1_med.jpeg",
+            "https://modero.xyz/static/images/house/cavolo/1_med.jpg"
+        ],
+        "logo": "https://modero.xyz/static/images/logo.png",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Località Chiazze 3",
+            "addressLocality": "Cartosio",
+            "addressRegion": "Piedmont",
+            "addressCountry": "IT"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 44.57995,
+            "longitude": 8.42605
+        },
+        "priceRange": "€70-€80",
+        "checkinTime": "15:00",
+        "checkoutTime": "10:00",
+        "petsAllowed": true,
+        "numberOfRooms": 3,
+        "availableLanguage": ["English", "Dutch", "Italian"],
+        "amenityFeature": [
+            { "@type": "LocationFeatureSpecification", "name": "Breakfast included", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Free WiFi", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Private bathroom", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Heating", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Bed linen and towels included", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Pets allowed", "value": true }
+        ],
+        "containsPlace": [
+            {
+                "@type": "HotelRoom",
+                "name": "Olivo",
+                "description": "The biggest room in the house, with a soft green interior, windows facing the forest and an adjacent private bathroom.",
+                "bed": { "@type": "BedDetails", "numberOfBeds": 1, "typeOfBed": "Double bed" }
+            },
+            {
+                "@type": "HotelRoom",
+                "name": "Melanzana",
+                "description": "A room with an antique interior and an adjacent private bathroom, ideal for a romantic getaway.",
+                "bed": { "@type": "BedDetails", "numberOfBeds": 1, "typeOfBed": "Double bed" }
+            },
+            {
+                "@type": "HotelRoom",
+                "name": "Cavolo",
+                "description": "A room in the older part of the house with thick walls that keep it cool in summer and an adjacent private bathroom.",
+                "bed": { "@type": "BedDetails", "numberOfBeds": 1, "typeOfBed": "Double bed" }
+            }
+        ],
+        "sameAs": [
+            "https://www.instagram.com/casa.modero/",
+            "https://www.facebook.com/Modero-104678462172960/"
+        ]
+    }
+    </script>
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,7 +122,7 @@
         <div class="sidebar-logo-wrap">
             <i onclick="w3_close()" class="fa fa-remove w3-hide-large"
                 style="position:absolute;top:1rem;right:1rem;cursor:pointer;font-size:1.1rem;color:rgba(255,255,255,0.5)"></i>
-            <a href="#"><img src="static/images/logo.png" alt="Casa Modero logo"
+            <a href="#"><img src="static/images/logo.png" alt="Casa Modero logo" width="500" height="500"
                     style="width:55%;height:auto;opacity:.9;"></a>
         </div>
 
@@ -94,7 +181,8 @@
         <!-- ── Welcome ── -->
         <div class="w3-container" id="casa-modero">
 
-            <video id="vid" class="fit-vid" controls></video>
+            <video id="vid" class="fit-vid" controls preload="metadata" playsinline
+                poster="static/images/house/other/0_med.jpg"></video>
 
             <h1 class="w3-text-green center-text">"Benvenuto"</h1>
             <h2 id="welcomeText" class="w3-text-green center-text">To the website of Casa Modero</h2>
@@ -194,7 +282,8 @@
                 nights and number of nights. Please <a class="w3-text-green" href="#contact">contact us</a> for more
                 information and to book your stay.</p>
             <iframe id="bookingFrame" src="https://www.bedandbreakfast.eu/en/ibook/v2/oaZvN3IE2tNt" width="100%"
-                height="780" frameborder="0" allowtransparency="true"></iframe>
+                height="780" frameborder="0" allowtransparency="true" loading="lazy"
+                title="Casa Modero booking calendar"></iframe>
         </div>
 
         <hr>
@@ -307,7 +396,8 @@
             <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1168.3714552147471!2d8.426054229280671!3d44.57995075392469!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xd2afbc8145a302a8!2zNDTCsDM0JzQ3LjgiTiA4wrAyNSczNS44IkU!5e1!3m2!1sen!2sit!4v1658751233118!5m2!1sen!2sit"
                 width="100%" height="420" style="border:none;border-radius:4px;margin-top:1.5rem;" allow="fullscreen"
-                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                title="Map showing the location of Casa Modero in Cartosio"></iframe>
         </div>
 
     </div><!-- /w3-main -->
