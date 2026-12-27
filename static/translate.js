@@ -103,7 +103,7 @@ const translations = {
         rules3: " - Roken is strikt verboden binnen het huis en buiten op het terrein van het huis.",
         rules4: " - Het is strikt verboden om vuur, kaarsen of wierook aan te steken in de kamers of in de gedeelde ruimtes van het huis.",
         rules5: " - Alleen toiletpapier mag in het toilet worden gegooid, voor andere objecten is er een prullenbak in de badkamer.",
-        rules6: " - Tussen 23:30 en 08:00 graag geen geluidsoverlastt. Gedurende de rest van de dag wordt van iedereen verwacht een respectvolle en passende houding aan te nemen uit respect voor alle gasten.",
+        rules6: " - Tussen 23:30 en 08:00 graag geen geluidsoverlast. Gedurende de rest van de dag wordt van iedereen verwacht een respectvolle en passende houding aan te nemen uit respect voor alle gasten.",
         rules7: " - Het is niet toegestaan om feestjes of evenementen in de accommodatie te organiseren zonder toestemming van de gastheer.",
         rules8: " - Aan het einde van elk verblijf moeten de kamersleutels en de hoofdingangssleutel van de B&B worden teruggegeven. Bij verlies of misplaatsing wordt een boete van 50 euro per verloren sleutel in rekening gebracht.",
         rules9: " - Eventuele schade aan het eigendom van de B&B en/of schade veroorzaakt door oneigenlijk gebruik van de aanwezige apparatuur, moet worden vergoed.",
